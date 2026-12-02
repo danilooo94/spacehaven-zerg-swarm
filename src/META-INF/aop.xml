@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<aspectj>
+  <aspects>
+    <aspect name="mod.zergswarm.ZergSwarmAspect" />
+  </aspects>
+  <weaver options="-Xlint:ignore -showWeaveInfo">
+    <include within="fi.bugbyte.spacehaven.stuff.Explosion" />
+    <include within="fi.bugbyte.spacehaven.world.Ship" />
+    <include within="fi.bugbyte.spacehaven.stuff.Monster" />
+    <include within="fi.bugbyte.spacehaven.stuff.Monster$CarryMonster" />
+    <include within="fi.bugbyte.spacehaven.stuff.Monster$AddFulLitMonster" />
+    <include within="fi.bugbyte.spacehaven.ai.MonsterAI$HiveAI" />
+    <include within="fi.bugbyte.spacehaven.ai.MonsterAI$Monster2AI" />
+    <include within="mod.zergswarm..*" />
+  </weaver>
+</aspectj>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mod>
+  <name>Zerg Swarm: Leviathan &amp; Colmeia (Enxame Zerg)</name>
+  <author>Dan</author>
+  <version>1.0.0</version>
+  <minimumLoaderVersion>0.12.5</minimumLoaderVersion>
+  <gameVersions>
+    <v>1.0.4</v>
+    <v>1.0.4_steam_4</v>
+  </gameVersions>
+  <modid>928000</modid>
+  <description>Adiciona o Enxame Zerg (inspirado em StarCraft) ao Space Haven, trazendo naves orgânicas próprias esculpidas no formato do LEVIATÃ, Colmeias vivas, Tentáculos de Ataque, Biomassa/Creep bioluminescente e castas completas de Zangões, Zergnídeos e Hidraliscas!
+
+• NAVES ORGÂNICAS PRÓPRIAS — LEVIATÃ ZERG:
+  - Setores podem abrigar Leviatãs Zerg com casco esculpido em silhueta orgânica (mandíbulas frontais, carapaça central violeta/magenta, barbatanas laterais e sacos dorsais bioluminescentes no teto), prontos para abordagem por comportas ou bombardeio de Esporos pelo espaço!
+  - O interior do Leviatã é coberto por Creep (Biomassa Zerg) com Nodos Bioluminescentes que iluminam os corredores em luz púrpura sem depender de eletricidade.
+
+• ESTRUTURAS BÁSICAS &amp; CASTAS DO ENXAME:
+  - COLMEIA ZERG: Núcleo orgânico central (~420 HP) que espalha Creep, gera Zangões, Zergnídeos e Hidraliscas, e dispara Sacos de Esporos pelo espaço contra outras naves do setor!
+  - TENTÁCULO DE ATAQUE (Spine Crawler): Bio-torreta orgânica enraizada no Creep (~230 HP) que empala invasores com rajadas de espinhos ósseos venenosos!
+  - ZANGÃO (Drone): Operário do Enxame que espalha Creep orgânico pelos compartimentos e pode se metamorfosear em novos Tentáculos de Ataque para fortalecer a Colmeia!
+  - ZERGNÍDEO (Zergling): Predador veloz de assalto em matilha com salto predatório e garras dilacerantes.
+  - HIDRALISCA (Hydralisk): Artilharia biológica de médio alcance que dispara rajadas de Espinhos Ácidos venenosos pelos corredores.</description>
+  <jars>
+    <jar>ZergSwarm.jar</jar>
+  </jars>
+  <config>
+    <var default="===============" value="" name="{Separator}">=====================================================================</var>
+    <var default="===============" value="" name="{Separator}">Naves Leviatã Zerg &amp; Presença nos Setores</var>
+    <var default="42" value="42" name="{ConvertAlienDerelictToLeviathanChance}">% de Derelicts com Aliens que viram um Leviatã Zerg esculpido [Padrão=42]</var>
+    <var default="34" value="34" name="{EmptyDerelictToLeviathanChance}">% de Derelicts vazios inexplorados que viram um Leviatã Zerg esculpido [Padrão=34]</var>
+    <var default="1" value="1" name="{SculptLeviathanHull}">Esculpir o casco do Derelict no formato orgânico do Leviatã Zerg (1=Sim, 0=Manter casco original) [Padrão=1]</var>
+    <var default="10" value="10" name="{MaxZergUnitsPerHive}">Limite máximo de Zergnídeos/Hidraliscas/Zangões simultâneos por Colmeia [Padrão=10]</var>
+    <var default="5" value="5" name="{MaxTentaclesPerShip}">Limite máximo de Tentáculos de Ataque (Spine Crawlers) por nave [Padrão=5]</var>
+    <var default="===============" value="" name="{Separator}">=====================================================================</var>
+    <var default="===============" value="" name="{Separator}">Comportamento do Enxame &amp; Sacos de Esporos do Leviatã</var>
+    <var default="1" value="1" name="{EnableDroneMorphToTentacle}">Zangões podem metamorfosear em novos Tentáculos de Ataque sobre o Creep (1=Sim, 0=Não) [Padrão=1]</var>
+    <var default="1" value="1" name="{EnableRangedBioAttacks}">Hidraliscas e Tentáculos de Ataque disparam Espinhos Ácidos à distância (1=Sim, 0=Não) [Padrão=1]</var>
+    <var default="165" value="165" name="{LeviathanSporePodIntervalSec}">Intervalo médio (segundos) para um Leviatã/Colmeia lançar Saco de Esporos em outra nave (0=Desativar) [Padrão=165]</var>
+    <var default="1" value="1" name="{AllowSporePodsToPlayerShip}">Permitir que Leviatãs lancem Sacos de Esporos contra a sua nave (1=Sim, 0=Não) [Padrão=1]</var>
+    <var default="6" value="6" name="{PlayerShipSporeWeight}">% de chance de um Saco de Esporos mirar na sua nave quando permitido [Padrão=6]</var>
+    <var default="1" value="1" name="{EnableZergLootDrops}">Dropar Biomassa, Carne e Cristais Mutagênicos ao eliminar Zergs e Colmeias (1=Sim, 0=Não) [Padrão=1]</var>
+  </config>
+</mod>

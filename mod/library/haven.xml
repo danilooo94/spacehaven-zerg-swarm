@@ -1,0 +1,620 @@
+<data>
+  <PersonalitySettings>
+    <!-- Zergnídeo / Zergling (~95 HP total, muito ágil) -->
+    <settings id="928021" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="-5" />
+        <l type="MonsterEnergy" change="110" />
+      </minMoods>
+      <minRates><l type="RecoverRate" change="55" /></minRates>
+      <attributes />
+    </settings>
+
+    <!-- Hidralisca / Hydralisk (~195 HP total, artilharia bio-ácida) -->
+    <settings id="928022" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="95" />
+        <l type="MonsterEnergy" change="150" />
+      </minMoods>
+      <minRates><l type="RecoverRate" change="60" /></minRates>
+      <attributes />
+    </settings>
+
+    <!-- Zangão / Zerg Drone (~110 HP total, operário/construtor) -->
+    <settings id="928023" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="10" />
+        <l type="MonsterEnergy" change="120" />
+      </minMoods>
+      <minRates><l type="RecoverRate" change="65" /></minRates>
+      <attributes />
+    </settings>
+
+    <!-- Colmeia Zerg / Zerg Hatchery-Hive (~420 HP total, núcleo da raça) -->
+    <settings id="928024" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="320" />
+      </minMoods>
+      <minRates><l type="RecoverRate" change="35" /></minRates>
+      <attributes />
+    </settings>
+
+    <!-- Tentáculo de Ataque / Spine Crawler (~230 HP total, bio-torreta enraizada) -->
+    <settings id="928025" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="130" />
+      </minMoods>
+      <minRates><l type="RecoverRate" change="30" /></minRates>
+      <attributes />
+    </settings>
+  </PersonalitySettings>
+
+  <CharacterCondition>
+    <!-- Veneno Ácido Zerg (Hidralisca & Tentáculo de Ataque) -->
+    <condition id="928035" meta="Non" color="Negative" stackable="true" onlyOne="false" displayOnScreen="true" addToLog="true">
+      <name tid="928106" />
+      <desc tid="928107" />
+      <applicableTo h="1" />
+      <recoverability combatHeals="false">
+        <healOneLevel useRecoveryRate="true" timeUnit="20.0" />
+      </recoverability>
+      <limit limit="6" />
+      <moodAffects>
+        <l type="Health" change="0">
+          <range min="-7" max="-3" />
+        </l>
+        <l type="Mood" change="-10" />
+      </moodAffects>
+      <rateAffects>
+        <l type="Accuracy" change="-14" />
+        <l type="WorkSpeed" change="-12" />
+      </rateAffects>
+      <capabilityAffects>
+        <l type="CouldRestInMedical" setTo="True" />
+      </capabilityAffects>
+      <charIcons>
+        <l i="21" />
+      </charIcons>
+    </condition>
+  </CharacterCondition>
+
+  <Explosion>
+    <!-- Saco de Esporos do Leviatã (ZERO dano ao casco; entrega Zergs a bordo da nave alvo!) -->
+    <explosion type="Roof" id="928030">
+      <levels>
+        <l damageTier="LightFurniture" shieldDamage="0" hullDamage="0" ftlDamage="0" facilityDamage="0.0" microBreachChance="0" shieldPenetrationBonus="100" levels="1">
+          <roofExpPackage id="3692" />
+          <floorExplosion id="0" />
+        </l>
+      </levels>
+    </explosion>
+
+    <!-- Espinho Ácido da Hidralisca (ZERO dano estrutural ao casco/paredes!) -->
+    <explosion type="Floor" id="928031" oxygenConsume="1" heightExpThres="2">
+      <levels>
+        <l levels="1">
+          <damageTypes>
+            <l type="Person" damageType="Laser">
+              <level min="2" max="4" />
+              <condition condition="928035" />
+            </l>
+          </damageTypes>
+          <floorExpPackage id="2210" />
+          <roofExpPackage id="0" />
+        </l>
+      </levels>
+    </explosion>
+
+    <!-- Empalamento do Tentáculo de Ataque / Spine Crawler (ZERO dano estrutural!) -->
+    <explosion type="Floor" id="928032" oxygenConsume="1" heightExpThres="2">
+      <levels>
+        <l levels="1">
+          <damageTypes>
+            <l type="Person" damageType="Bite">
+              <level min="3" max="5" />
+              <condition condition="928035" />
+            </l>
+          </damageTypes>
+          <floorExpPackage id="2162" />
+          <roofExpPackage id="0" />
+        </l>
+      </levels>
+    </explosion>
+  </Explosion>
+
+  <Monster>
+    <!-- 1) ZERGNÍDEO / ZERGLING (cid=928011) - Predador veloz de matilha com salto predatório -->
+    <monster cid="928011" freeAnimationSpeed="true" barOffY="34" corpseRation="30" corpseItem="1955" entitySpeed="1.75" carrySpeed="1.0" animationSpeed="1.25">
+      <monsterName tid="928101" />
+      <datasheetAnim aid="zergZerglingDatasheet" />
+      <tasks>
+        <l task="Walk">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D1" useFlipped="true"><animation aid="zergZerglingWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D7" useFlipped="true"><animation aid="zergZerglingWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D2" useFlipped="true"><animation aid="zergZerglingWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D6" useFlipped="true"><animation aid="zergZerglingWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D8" useFlipped="true"><animation aid="zergZerglingWalk_8" /></l>
+          </action>
+          <idle>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D1" useFlipped="true"><animation aid="zergZerglingWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D7" useFlipped="true"><animation aid="zergZerglingWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D2" useFlipped="true"><animation aid="zergZerglingWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D6" useFlipped="true"><animation aid="zergZerglingWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D8" useFlipped="true"><animation aid="zergZerglingWalk_8" /></l>
+          </idle>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="4" dir="D1" useFlipped="true"><animation aid="zergZerglingCorpse" /></l>
+          </action>
+        </l>
+        <l task="MakeCocoon">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D1" useFlipped="true"><animation aid="zergZerglingMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D7" useFlipped="true"><animation aid="zergZerglingMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D2" useFlipped="true"><animation aid="zergZerglingMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D6" useFlipped="true"><animation aid="zergZerglingMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D8" useFlipped="true"><animation aid="zergZerglingMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Carry">
+          <action>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="false" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D1" useFlipped="true"><animation aid="zergZerglingWalk_1" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="false" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D7" useFlipped="true"><animation aid="zergZerglingWalk_7" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="false" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D2" useFlipped="true"><animation aid="zergZerglingWalk_2" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="true" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D6" useFlipped="true"><animation aid="zergZerglingWalk_6" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="true" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D8" useFlipped="true"><animation aid="zergZerglingWalk_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Melee">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D1" useFlipped="true"><animation aid="zergZerglingMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D7" useFlipped="true"><animation aid="zergZerglingMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D2" useFlipped="true"><animation aid="zergZerglingMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D6" useFlipped="true"><animation aid="zergZerglingMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D8" useFlipped="true"><animation aid="zergZerglingMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Attack1">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D1" useFlipped="true"><animation aid="zergZerglingMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D7" useFlipped="true"><animation aid="zergZerglingMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D2" useFlipped="true"><animation aid="zergZerglingMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D6" useFlipped="true"><animation aid="zergZerglingMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D8" useFlipped="true"><animation aid="zergZerglingMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Extra1">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D1" useFlipped="true"><animation aid="zergZerglingMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D7" useFlipped="true"><animation aid="zergZerglingMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D2" useFlipped="true"><animation aid="zergZerglingMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D6" useFlipped="true"><animation aid="zergZerglingMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D8" useFlipped="true"><animation aid="zergZerglingMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="SitCry">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="12" dir="D1" useFlipped="true"><animation aid="zergZerglingWalk_1" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+      </tasks>
+      <damageTypes>
+        <l type="Person" damageType="Bite">
+          <level min="2" max="4" />
+          <condition condition="1003" />
+        </l>
+        <l type="Item">
+          <range min="3" max="8" />
+        </l>
+      </damageTypes>
+      <monsterPersonality settingsFrom="928021" />
+      <monsterType type="Monster2">
+        <dash dashCooldown="6.5" entitySpeed="9.2" dashLength="10" dash="Attack1" dashPrepare="Extra1" />
+      </monsterType>
+      <deathEffect effect="2036" />
+      <carryOffsets>
+        <l dir="D1" x="0" y="0" /><l dir="D7" x="0" y="0" /><l dir="D2" x="0" y="0" /><l dir="D6" x="0" y="0" />
+        <l dir="D8" x="0" y="0" /><l dir="D3" x="0" y="0" /><l dir="D9" x="0" y="0" /><l dir="D4" x="0" y="0" />
+      </carryOffsets>
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+        <l type="MonsterEnergy" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+
+    <!-- 2) HIDRALISCA / HYDRALISK (cid=928012) - Artilharia biológica de Espinhos Ácidos -->
+    <monster cid="928012" freeAnimationSpeed="false" barOffY="50" corpseRation="50" corpseItem="3077" entitySpeed="1.10" carrySpeed="0.8" animationSpeed="1.0">
+      <monsterName tid="928102" />
+      <datasheetAnim aid="zergHydraliskDatasheet" />
+      <tasks>
+        <l task="Walk">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D1" useFlipped="true"><animation aid="zergHydraliskWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D7" useFlipped="true"><animation aid="zergHydraliskWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D2" useFlipped="true"><animation aid="zergHydraliskWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D6" useFlipped="true"><animation aid="zergHydraliskWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D8" useFlipped="true"><animation aid="zergHydraliskWalk_8" /></l>
+          </action>
+          <idle>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D1" useFlipped="true"><animation aid="zergHydraliskWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D7" useFlipped="true"><animation aid="zergHydraliskWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D2" useFlipped="true"><animation aid="zergHydraliskWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D6" useFlipped="true"><animation aid="zergHydraliskWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D8" useFlipped="true"><animation aid="zergHydraliskWalk_8" /></l>
+          </idle>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="4" dir="D1" useFlipped="true"><animation aid="zergHydraliskCorpse" /></l>
+          </action>
+        </l>
+        <l task="Melee">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D1" useFlipped="true"><animation aid="zergHydraliskMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D7" useFlipped="true"><animation aid="zergHydraliskMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D2" useFlipped="true"><animation aid="zergHydraliskMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D6" useFlipped="true"><animation aid="zergHydraliskMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D8" useFlipped="true"><animation aid="zergHydraliskMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="SitCry">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="16" dir="D1" useFlipped="true"><animation aid="zergHydraliskWalk_1" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+      </tasks>
+      <damageTypes>
+        <l type="Person" damageType="Bite">
+          <level min="3" max="5" />
+          <condition condition="928035" />
+        </l>
+        <l type="Item">
+          <range min="4" max="11" />
+        </l>
+      </damageTypes>
+      <monsterPersonality settingsFrom="928022" />
+      <monsterType type="Monster1" />
+      <deathEffect effect="2036" />
+      <carryOffsets />
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+        <l type="MonsterEnergy" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+
+    <!-- 3) ZANGÃO / ZERG DRONE (cid=928013) - Operário que espalha Creep e metamorfoseia em Tentáculos -->
+    <monster cid="928013" freeAnimationSpeed="false" barOffY="40" corpseRation="35" corpseItem="1955" entitySpeed="1.15" carrySpeed="0.9" animationSpeed="1.0">
+      <monsterName tid="928103" />
+      <datasheetAnim aid="zergDroneDatasheet" />
+      <tasks>
+        <l task="Walk">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="zergDroneWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D7" useFlipped="true"><animation aid="zergDroneWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D2" useFlipped="true"><animation aid="zergDroneWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D6" useFlipped="true"><animation aid="zergDroneWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D8" useFlipped="true"><animation aid="zergDroneWalk_8" /></l>
+          </action>
+          <idle>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="zergDroneWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D7" useFlipped="true"><animation aid="zergDroneWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D2" useFlipped="true"><animation aid="zergDroneWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D6" useFlipped="true"><animation aid="zergDroneWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D8" useFlipped="true"><animation aid="zergDroneWalk_8" /></l>
+          </idle>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="4" dir="D1" useFlipped="true"><animation aid="zergDroneCorpse" /></l>
+          </action>
+        </l>
+        <l task="Melee">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="zergDroneMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D7" useFlipped="true"><animation aid="zergDroneMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D2" useFlipped="true"><animation aid="zergDroneMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D6" useFlipped="true"><animation aid="zergDroneMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D8" useFlipped="true"><animation aid="zergDroneMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="SitCry">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="zergDroneWalk_1" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+      </tasks>
+      <damageTypes>
+        <l type="Person" damageType="Bite">
+          <level min="1" max="2" />
+          <condition condition="1003" />
+        </l>
+        <l type="Item">
+          <range min="2" max="5" />
+        </l>
+      </damageTypes>
+      <monsterPersonality settingsFrom="928023" />
+      <monsterType type="Monster1" />
+      <deathEffect effect="2036" />
+      <carryOffsets />
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+        <l type="MonsterEnergy" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+
+    <!-- 4) COLMEIA ZERG / ZERG HATCHERY-HIVE (cid=928014) - Estrutura central que gera Zangões, Zergnídeos e Hidraliscas -->
+    <monster cid="928014" freeAnimationSpeed="false" barOffY="62" corpseRation="95" corpseItem="3712" entitySpeed="1.0" carrySpeed="0.0" animationSpeed="1.0">
+      <monsterName tid="928104" />
+      <datasheetAnim aid="zergHatcheryDatasheet" />
+      <tasks>
+        <l task="Idle">
+          <action>
+            <l type="Single" dir="D1" useFlipped="true"><animation aid="zergHatcheryIdle" /></l>
+          </action>
+          <shadow aid="objectShadow1" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="4" dir="D1" useFlipped="true"><animation aid="zergHatcheryCorpse" /></l>
+          </action>
+        </l>
+      </tasks>
+      <damageTypes />
+      <monsterPersonality settingsFrom="928024" />
+      <monsterType type="Hive" maxMonster1="0" maxMonster2="0" maxWallCocoons="0" maxIdleEggs="0" maxDecoEggs="0">
+        <fullLit aid="zergHatcheryFullLit" />
+      </monsterType>
+      <deathEffect effect="2036" />
+      <carryOffsets />
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+
+    <!-- 5) TENTÁCULO DE ATAQUE / SPINE CRAWLER (cid=928015) - Bio-torreta orgânica enraizada no Creep -->
+    <monster cid="928015" freeAnimationSpeed="false" barOffY="56" corpseRation="60" corpseItem="3077" entitySpeed="1.0" carrySpeed="0.0" animationSpeed="1.0">
+      <monsterName tid="928105" />
+      <datasheetAnim aid="zergTentacleDatasheet" />
+      <tasks>
+        <l task="Idle">
+          <action>
+            <l type="Single" dir="D1" useFlipped="true"><animation aid="zergTentacleIdle" /></l>
+          </action>
+          <shadow aid="objectShadow1" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="4" dir="D1" useFlipped="true"><animation aid="zergTentacleCorpse" /></l>
+          </action>
+        </l>
+      </tasks>
+      <damageTypes />
+      <monsterPersonality settingsFrom="928025" />
+      <monsterType type="Hive" maxMonster1="0" maxMonster2="0" maxWallCocoons="0" maxIdleEggs="0" maxDecoEggs="0">
+        <fullLit aid="zergTentacleFullLit" />
+      </monsterType>
+      <deathEffect effect="2036" />
+      <carryOffsets />
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+  </Monster>
+
+  <Element>
+    <!-- 1) CREEP ZERG: VEIAS ORGÂNICAS NO PISO (mid=928040) -->
+    <me mid="928040" ec="1" costGroup="0" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="true" renderOnFloorPartially="false" noMoveDismantle="true" cannotBeSelected="true" walkGridCost="0" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="zergCreepVeins" flx="false" />
+                <r90 aid="zergCreepVeins" flx="true" />
+                <r180 aid="zergCreepVeins" flx="false" />
+                <r270 aid="zergCreepVeins" flx="true" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="zergCreepVeinsLit" flx="false" />
+              <r90 aid="zergCreepVeinsLit" flx="true" />
+              <r180 aid="zergCreepVeinsLit" flx="false" />
+              <r270 aid="zergCreepVeinsLit" flx="true" />
+            </additionaFullLit>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 2) CREEP ZERG: TAPETE DE BIOMASSA PÚRPURA NO PISO (mid=928041) -->
+    <me mid="928041" ec="1" costGroup="0" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="true" renderOnFloorPartially="false" noMoveDismantle="true" cannotBeSelected="true" walkGridCost="0" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="zergCreepFlesh" flx="false" />
+                <r90 aid="zergCreepFlesh" flx="true" />
+                <r180 aid="zergCreepFlesh" flx="false" />
+                <r270 aid="zergCreepFlesh" flx="true" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="zergCreepFleshLit" flx="false" />
+              <r90 aid="zergCreepFleshLit" flx="true" />
+              <r180 aid="zergCreepFleshLit" flx="false" />
+              <r270 aid="zergCreepFleshLit" flx="true" />
+            </additionaFullLit>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 3) CREEP ZERG: POÇA BIO-ÁCIDA BIOLUMINESCENTE (mid=928042) -->
+    <me mid="928042" ec="1" costGroup="0" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="true" renderOnFloorPartially="false" noMoveDismantle="true" cannotBeSelected="true" walkGridCost="0" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="zergCreepPool" flx="false" />
+                <r90 aid="zergCreepPool" flx="true" />
+                <r180 aid="zergCreepPool" flx="false" />
+                <r270 aid="zergCreepPool" flx="true" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="zergCreepPoolLit" flx="false" />
+              <r90 aid="zergCreepPoolLit" flx="true" />
+              <r180 aid="zergCreepPoolLit" flx="false" />
+              <r270 aid="zergCreepPoolLit" flx="true" />
+            </additionaFullLit>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 4) NODO DE CREEP BIOLUMINESCENTE (CREEP TUMOR) + LUZ PÚRPURA SEM ENERGIA (mid=928043) -->
+    <me mid="928043" ec="2" costGroup="0" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="true" renderOnFloorPartially="false" noMoveDismantle="true" cannotBeSelected="true" walkGridCost="0" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="zergCreepTumor" flx="false" />
+                <r90 aid="zergCreepTumor" flx="false" />
+                <r180 aid="zergCreepTumor" flx="false" />
+                <r270 aid="zergCreepTumor" flx="false" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="zergCreepTumorLit" flx="false" />
+              <r90 aid="zergCreepTumorLit" flx="false" />
+              <r180 aid="zergCreepTumorLit" flx="false" />
+              <r270 aid="zergCreepTumorLit" flx="false" />
+            </additionaFullLit>
+          </element>
+        </l>
+        <l type="Light" eid="2" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" playAnimation="false" walkGridCost="0" lightValue="None">
+            <definedStates>
+              <l state="Standby">
+                <light skipCenter="false" powerTier="None" color="7a24a8fe">
+                  <offset x="0" y="0" />
+                  <second color="b844fffe" ratio="0.38" dimming="82" />
+                  <flood distance="6" brightness="330" />
+                </light>
+              </l>
+            </definedStates>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 5) SACO DE LARVAS / OVOS ZERG DESTRUTÍVEL + LUZ BIO-ÁCIDA (mid=928044) -->
+    <me mid="928044" ec="2" costGroup="1433" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="false" renderOnFloorPartially="false" noMoveDismantle="false" cannotBeSelected="false" walkGridCost="100" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="zergEggSac" flx="false" />
+                <r90 aid="zergEggSac" flx="false" />
+                <r180 aid="zergEggSac" flx="false" />
+                <r270 aid="zergEggSac" flx="false" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="zergEggSacLit" flx="false" />
+              <r90 aid="zergEggSacLit" flx="false" />
+              <r180 aid="zergEggSacLit" flx="false" />
+              <r270 aid="zergEggSacLit" flx="false" />
+            </additionaFullLit>
+            <destruction noRubble="true">
+              <effect effect="2036" />
+            </destruction>
+          </element>
+        </l>
+        <l type="Light" eid="2" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" playAnimation="false" walkGridCost="0" lightValue="None">
+            <definedStates>
+              <l state="Standby">
+                <light skipCenter="false" powerTier="None" color="5c1e86fe">
+                  <offset x="0" y="0" />
+                  <second color="58e862fe" ratio="0.32" dimming="88" />
+                  <flood distance="4" brightness="260" />
+                </light>
+              </l>
+            </definedStates>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 6) SACO DORSAL / ESPINHA DE CARAPAÇA DO LEVIATÃ NO TETO EXTERIOR (RoofMount, mid=928045) -->
+    <me mid="928045" ec="1" costGroup="0" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="RoofMount" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" onFloorRoofMount="false" walkGridCost="0" lightValue="None">
+            <definedStates>
+              <l state="Standby" x="0" y="66">
+                <r0 aid="zergLeviathanRoofSac" flx="false" />
+                <r90 aid="zergLeviathanRoofSac" flx="true" />
+                <r180 aid="zergLeviathanRoofSac" flx="false" />
+                <r270 aid="zergLeviathanRoofSac" flx="true" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="66" mirX="0" mirY="66" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="zergLeviathanRoofSacLit" flx="false" />
+              <r90 aid="zergLeviathanRoofSacLit" flx="true" />
+              <r180 aid="zergLeviathanRoofSacLit" flx="false" />
+              <r270 aid="zergLeviathanRoofSacLit" flx="true" />
+            </additionaFullLit>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+  </Element>
+</data>

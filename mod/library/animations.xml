@@ -1,0 +1,302 @@
+<AllAnimations>
+  <animations>
+    <!-- ==================== ZERGNIDEO / ZERGLING (928200 - 928211) ==================== -->
+    <ba n="zergZerglingDatasheet" f="30" ks="1" id="928200">
+      <bones><b id="0"><pos><p f="1" x="0" y="16" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_datasheet.png" /></items>
+    </ba>
+    <ba n="zergZerglingCorpse" f="30" ks="1" id="928201">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="2" sx="1" sy="1" r="0" filename="zerg_zergling_corpse.png" /></items>
+    </ba>
+    <ba n="zergZerglingWalk_1" f="14" ks="1,5,9" id="928202">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk_d1.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk2_d1.png" />
+      </items>
+    </ba>
+    <ba n="zergZerglingWalk_2" f="14" ks="1,5,9" id="928203">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk_d2.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk2_d2.png" />
+      </items>
+    </ba>
+    <ba n="zergZerglingWalk_6" f="14" ks="1,5,9" id="928204">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk_d6.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk2_d6.png" />
+      </items>
+    </ba>
+    <ba n="zergZerglingWalk_7" f="14" ks="1,5,9" id="928205">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk_d7.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk2_d7.png" />
+      </items>
+    </ba>
+    <ba n="zergZerglingWalk_8" f="14" ks="1,5,9" id="928206">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk_d8.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_walk2_d8.png" />
+      </items>
+    </ba>
+    <ba n="zergZerglingMelee_1" f="16" ks="1,4,8" id="928207">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-5" y="-3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_melee_d1.png" /></items>
+    </ba>
+    <ba n="zergZerglingMelee_2" f="16" ks="1,4,8" id="928208">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="-5" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_melee_d2.png" /></items>
+    </ba>
+    <ba n="zergZerglingMelee_6" f="16" ks="1,4,8" id="928209">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="5" y="0" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_melee_d6.png" /></items>
+    </ba>
+    <ba n="zergZerglingMelee_7" f="16" ks="1,4,8" id="928210">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-5" y="3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_melee_d7.png" /></items>
+    </ba>
+    <ba n="zergZerglingMelee_8" f="16" ks="1,4,8" id="928211">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="5" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_zergling_melee_d8.png" /></items>
+    </ba>
+
+    <!-- ==================== HIDRALISCA / HYDRALISK (928220 - 928231) ==================== -->
+    <ba n="zergHydraliskDatasheet" f="30" ks="1" id="928220">
+      <bones><b id="0"><pos><p f="1" x="0" y="20" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_datasheet.png" /></items>
+    </ba>
+    <ba n="zergHydraliskCorpse" f="30" ks="1" id="928221">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="2" sx="1" sy="1" r="0" filename="zerg_hydralisk_corpse.png" /></items>
+    </ba>
+    <ba n="zergHydraliskWalk_1" f="12" ks="1,5,9" id="928222">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk_d1.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk2_d1.png" />
+      </items>
+    </ba>
+    <ba n="zergHydraliskWalk_2" f="12" ks="1,5,9" id="928223">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk_d2.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk2_d2.png" />
+      </items>
+    </ba>
+    <ba n="zergHydraliskWalk_6" f="12" ks="1,5,9" id="928224">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk_d6.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk2_d6.png" />
+      </items>
+    </ba>
+    <ba n="zergHydraliskWalk_7" f="12" ks="1,5,9" id="928225">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk_d7.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk2_d7.png" />
+      </items>
+    </ba>
+    <ba n="zergHydraliskWalk_8" f="12" ks="1,5,9" id="928226">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk_d8.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_walk2_d8.png" />
+      </items>
+    </ba>
+    <ba n="zergHydraliskMelee_1" f="15" ks="1,4,8" id="928227">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-5" y="-3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_melee_d1.png" /></items>
+    </ba>
+    <ba n="zergHydraliskMelee_2" f="15" ks="1,4,8" id="928228">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="-5" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_melee_d2.png" /></items>
+    </ba>
+    <ba n="zergHydraliskMelee_6" f="15" ks="1,4,8" id="928229">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="5" y="0" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_melee_d6.png" /></items>
+    </ba>
+    <ba n="zergHydraliskMelee_7" f="15" ks="1,4,8" id="928230">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-5" y="3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_melee_d7.png" /></items>
+    </ba>
+    <ba n="zergHydraliskMelee_8" f="15" ks="1,4,8" id="928231">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="5" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydralisk_melee_d8.png" /></items>
+    </ba>
+
+    <!-- ==================== ZANGAO / ZERG DRONE (928240 - 928251) ==================== -->
+    <ba n="zergDroneDatasheet" f="30" ks="1" id="928240">
+      <bones><b id="0"><pos><p f="1" x="0" y="18" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_datasheet.png" /></items>
+    </ba>
+    <ba n="zergDroneCorpse" f="30" ks="1" id="928241">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="2" sx="1" sy="1" r="0" filename="zerg_drone_corpse.png" /></items>
+    </ba>
+    <ba n="zergDroneWalk_1" f="12" ks="1,5,9" id="928242">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk_d1.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk2_d1.png" />
+      </items>
+    </ba>
+    <ba n="zergDroneWalk_2" f="12" ks="1,5,9" id="928243">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk_d2.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk2_d2.png" />
+      </items>
+    </ba>
+    <ba n="zergDroneWalk_6" f="12" ks="1,5,9" id="928244">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk_d6.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk2_d6.png" />
+      </items>
+    </ba>
+    <ba n="zergDroneWalk_7" f="12" ks="1,5,9" id="928245">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk_d7.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk2_d7.png" />
+      </items>
+    </ba>
+    <ba n="zergDroneWalk_8" f="12" ks="1,5,9" id="928246">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk_d8.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_walk2_d8.png" />
+      </items>
+    </ba>
+    <ba n="zergDroneMelee_1" f="15" ks="1,4,8" id="928247">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-3" y="-2" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_melee_d1.png" /></items>
+    </ba>
+    <ba n="zergDroneMelee_2" f="15" ks="1,4,8" id="928248">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="-3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_melee_d2.png" /></items>
+    </ba>
+    <ba n="zergDroneMelee_6" f="15" ks="1,4,8" id="928249">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="4" y="0" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_melee_d6.png" /></items>
+    </ba>
+    <ba n="zergDroneMelee_7" f="15" ks="1,4,8" id="928250">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-3" y="2" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_melee_d7.png" /></items>
+    </ba>
+    <ba n="zergDroneMelee_8" f="15" ks="1,4,8" id="928251">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_drone_melee_d8.png" /></items>
+    </ba>
+
+    <!-- ==================== COLMEIA ZERG / HATCHERY-HIVE (928260 - 928263) ==================== -->
+    <ba n="zergHatcheryDatasheet" f="30" ks="1" id="928260">
+      <bones><b id="0"><pos><p f="1" x="0" y="22" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hatchery_datasheet.png" /></items>
+    </ba>
+    <ba n="zergHatcheryIdle" f="12" ks="1,7,13" id="928261">
+      <bones><b id="0"><pos><p f="1" x="0" y="20" sx="1" sy="1" r="0" col="-1" /><p f="7" x="0" y="21" sx="1.04" sy="1.04" r="0" col="-1" /><p f="13" x="0" y="20" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hatchery_idle.png" /></items>
+    </ba>
+    <ba n="zergHatcheryFullLit" f="12" ks="1,7,13" id="928262">
+      <bones><b id="0"><pos><p f="1" x="0" y="20" sx="1" sy="1" r="0" col="-1" /><p f="7" x="0" y="21" sx="1.06" sy="1.06" r="0" col="-1" /><p f="13" x="0" y="20" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hatchery_lit.png" /></items>
+    </ba>
+    <ba n="zergHatcheryCorpse" f="30" ks="1" id="928263">
+      <bones><b id="0"><pos><p f="1" x="0" y="6" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hatchery_corpse.png" /></items>
+    </ba>
+
+    <!-- ==================== TENTACULO DE ATAQUE / SPINE CRAWLER (928264 - 928267) ==================== -->
+    <ba n="zergTentacleDatasheet" f="30" ks="1" id="928264">
+      <bones><b id="0"><pos><p f="1" x="0" y="20" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_tentacle_datasheet.png" /></items>
+    </ba>
+    <ba n="zergTentacleIdle" f="14" ks="1,7,13" id="928265">
+      <bones><b id="0"><pos><p f="1" x="0" y="22" sx="1" sy="1" r="0" col="-1" /><p f="7" x="0" y="24" sx="1.04" sy="1.05" r="0" col="-1" /><p f="13" x="0" y="22" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_tentacle_idle.png" /></items>
+    </ba>
+    <ba n="zergTentacleFullLit" f="14" ks="1,7,13" id="928266">
+      <bones><b id="0"><pos><p f="1" x="0" y="22" sx="1" sy="1" r="0" col="-1" /><p f="7" x="0" y="24" sx="1.06" sy="1.07" r="0" col="-1" /><p f="13" x="0" y="22" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_tentacle_lit.png" /></items>
+    </ba>
+    <ba n="zergTentacleCorpse" f="30" ks="1" id="928267">
+      <bones><b id="0"><pos><p f="1" x="0" y="6" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_tentacle_corpse.png" /></items>
+    </ba>
+
+    <!-- ==================== PROJETEIS ZERG & SACO DE ESPOROS DO LEVIATA (928270 - 928273) ==================== -->
+    <ba n="hydraAcidSpineProj" f="30" ks="1" id="928270">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_hydra_spine.png" /></items>
+    </ba>
+    <ba n="tentacleImpalerProj" f="30" ks="1" id="928271">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_tentacle_spike.png" /></items>
+    </ba>
+    <ba n="zergSporePodSpace" f="30" ks="1" id="928272">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_spore_pod.png" /></items>
+    </ba>
+    <ba n="zergSporePodTactical" f="30" ks="1" id="928273">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_spore_tactical.png" /></items>
+    </ba>
+
+    <!-- ==================== CREEP ZERG, OVOS & TETO DO LEVIATA (928280 - 928291) ==================== -->
+    <ba n="zergCreepVeins" f="18" ks="1,10,19" id="928280">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="10" x="0" y="0" sx="1.02" sy="1.02" r="0" col="-1" /><p f="19" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_creep_veins.png" /></items>
+    </ba>
+    <ba n="zergCreepVeinsLit" f="18" ks="1,10,19" id="928281">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="10" x="0" y="0" sx="1.05" sy="1.05" r="0" col="-1" /><p f="19" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_creep_veins_lit.png" /></items>
+    </ba>
+    <ba n="zergCreepFlesh" f="16" ks="1,9,17" id="928282">
+      <bones><b id="0"><pos><p f="1" x="0" y="1" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="1" sx="1.03" sy="1.03" r="0" col="-1" /><p f="17" x="0" y="1" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_creep_flesh.png" /></items>
+    </ba>
+    <ba n="zergCreepFleshLit" f="16" ks="1,9,17" id="928283">
+      <bones><b id="0"><pos><p f="1" x="0" y="1" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="1" sx="1.05" sy="1.05" r="0" col="-1" /><p f="17" x="0" y="1" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_creep_flesh_lit.png" /></items>
+    </ba>
+    <ba n="zergCreepPool" f="16" ks="1,9,17" id="928284">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1.03" sy="1.03" r="0" col="-1" /><p f="17" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_creep_pool.png" /></items>
+    </ba>
+    <ba n="zergCreepPoolLit" f="16" ks="1,9,17" id="928285">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1.06" sy="1.06" r="0" col="-1" /><p f="17" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_creep_pool_lit.png" /></items>
+    </ba>
+    <ba n="zergCreepTumor" f="14" ks="1,8,15" id="928286">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1.04" sy="1.04" r="0" col="-1" /><p f="15" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_creep_tumor.png" /></items>
+    </ba>
+    <ba n="zergCreepTumorLit" f="14" ks="1,8,15" id="928287">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1.07" sy="1.07" r="0" col="-1" /><p f="15" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_creep_tumor_lit.png" /></items>
+    </ba>
+    <ba n="zergEggSac" f="14" ks="1,8,15" id="928288">
+      <bones><b id="0"><pos><p f="1" x="0" y="14" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="15" sx="1.03" sy="1.03" r="0" col="-1" /><p f="15" x="0" y="14" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_egg_sac.png" /></items>
+    </ba>
+    <ba n="zergEggSacLit" f="14" ks="1,8,15" id="928289">
+      <bones><b id="0"><pos><p f="1" x="0" y="14" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="15" sx="1.05" sy="1.05" r="0" col="-1" /><p f="15" x="0" y="14" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_egg_sac_lit.png" /></items>
+    </ba>
+    <ba n="zergLeviathanRoofSac" f="16" ks="1,9,17" id="928290">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="1" sx="1.03" sy="1.03" r="0" col="-1" /><p f="17" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_leviathan_roof_sac.png" /></items>
+    </ba>
+    <ba n="zergLeviathanRoofSacLit" f="16" ks="1,9,17" id="928291">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="1" sx="1.06" sy="1.06" r="0" col="-1" /><p f="17" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="zerg_leviathan_roof_sac_lit.png" /></items>
+    </ba>
+  </animations>
+</AllAnimations>
